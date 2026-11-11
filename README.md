@@ -32,3 +32,19 @@ Abrir el cuaderno en Google Colab y usar *Entorno de ejecución > Reiniciar sesi
 
 ## Declaración de uso de IA
 Utilicé ChatGPT para ayudarme a organizar las ideas y completar la información de mi proyecto. Revisé las respuestas y las adapté a lo que quiero lograr con MADÚ.
+
+## Supuestos y limitaciones
+
+Supuesto 1  Precios y promociones publicados
+Suponemos que los precios y promociones publicados por la competencia siguen vigentes en la fecha en que los registramos.
+
+Supuesto 2  Interés reflejado en redes sociales
+Suponemos que los comentarios y las reacciones reflejan el interés de las personas en cada tipo de curso virtual de pastelería, aunque no garantizan compras.
+
+Limitación  Información pública disponible
+Solo analizaremos información pública de 5 emprendimientos que ofrecen cursos virtuales de pastelería durante un período de 3 meses. No conoceremos sus ventas ni las inscripciones reales, por lo que los resultados reflejarán únicamente las tendencias observadas en sus publicaciones.
+
+Por qué importa para el decisor?
+Esto ayuda a la propietaria de MADÚ a comparar mensualmente los precios y promociones de la competencia, identificar los cursos que generan mayor interés y decidir cuáles probar primero, sin confundir popularidad con ventas. Antes de invertir, podrá validar el interés mediante una encuesta o preventa.
+
+
