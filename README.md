@@ -36,15 +36,15 @@ Utilicé ChatGPT para ayudarme a organizar las ideas y completar la información
 ## Supuestos y limitaciones
 
 Supuesto 1  Precios y promociones publicados
-Suponemos que los precios y promociones publicados por la competencia están vigentes durante el mes en que los registramos.
+Suponemos que los precios y promociones publicados por la competencia siguen vigentes en la fecha en que los registramos.
 
 Supuesto 2  Interés reflejado en redes sociales
-Suponemos que los comentarios, las reacciones y las búsquedas reflejan interés en ciertos cursos, aunque no garantizan compras.
+Suponemos que los comentarios y las reacciones reflejan el interés de las personas en cada tipo de curso virtual de pastelería, aunque no garantizan compras.
 
 Limitación  Información pública disponible
-Solo analizaremos información pública; no conoceremos las ventas ni las inscripciones reales de la competencia.
+Solo analizaremos información pública de 5 emprendimientos que ofrecen cursos virtuales de pastelería durante un período de 3 meses. No conoceremos sus ventas ni las inscripciones reales, por lo que los resultados reflejarán únicamente las tendencias observadas en sus publicaciones.
 
 Por qué importa para el decisor?
-Esto ayuda a la propietaria de MADÚ a comparar precios y elegir qué cursos probar primero, sin confundir popularidad con ventas. Antes de invertir, podrá confirmar el interés con una encuesta o preventa.
+Esto ayuda a la propietaria de MADÚ a comparar mensualmente los precios y promociones de la competencia, identificar los cursos que generan mayor interés y decidir cuáles probar primero, sin confundir popularidad con ventas. Antes de invertir, podrá validar el interés mediante una encuesta o preventa.
 
 
